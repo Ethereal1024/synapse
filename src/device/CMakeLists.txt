@@ -6,6 +6,7 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 project(device LANGUAGES CXX)
 
 add_library(${PROJECT_NAME} STATIC
+  src/motor.cpp
 )
 
 target_include_directories(${PROJECT_NAME} PUBLIC

@@ -3,8 +3,8 @@
 
 #ifdef HAL_UART_MODULE_ENABLED
 
-#include "uart_port.hpp"
-#include "uart_sender.hpp"
-#include "uart_receiver.hpp"
+#include "synapse/uart_port.hpp"
+#include "synapse/uart_sender.hpp"
+#include "synapse/uart_receiver.hpp"
 
 #endif

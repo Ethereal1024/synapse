@@ -6,7 +6,7 @@
 
 #include <vector>
 
-#include "vertebra/design/loon.hpp"
+#include "synapse/loon.hpp"
 
 namespace syn::uart {
 

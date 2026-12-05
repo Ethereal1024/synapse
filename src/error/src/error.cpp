@@ -1,4 +1,4 @@
-#include "error.hpp"
+#include "synapse/error.hpp"
 
 namespace syn
 {

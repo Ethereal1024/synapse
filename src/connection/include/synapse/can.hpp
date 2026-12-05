@@ -4,8 +4,8 @@
 
 #ifdef HAL_CAN_MODULE_ENABLED
 
-#include "can_port.hpp"
-#include "can_receiver.hpp"
-#include "can_sender.hpp"
+#include "synapse/can_port.hpp"
+#include "synapse/can_receiver.hpp"
+#include "synapse/can_sender.hpp"
 
 #endif

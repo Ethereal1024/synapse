@@ -7,8 +7,8 @@
 #include <unordered_map>
 #include <vector>
 
-#include "vertebra/design/loon.hpp"
-#include "callback.hpp"
+#include "synapse/loon.hpp"
+#include "synapse/callback.hpp"
 
 namespace syn::can
 {

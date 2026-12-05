@@ -1,4 +1,4 @@
-#include "loon.hpp"
+#include "synapse/loon.hpp"
 #include "synapse/syn_task.hpp"
 
 namespace syn {

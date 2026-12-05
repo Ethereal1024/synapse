@@ -1,4 +1,4 @@
-#include "synapse/components.hpp"
+#include "synapse/defs.hpp"
 
 #include "FreeRTOS.h"
 #include "task.h"

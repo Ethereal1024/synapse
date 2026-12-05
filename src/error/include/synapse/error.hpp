@@ -7,9 +7,9 @@
 
 namespace syn {
 
-class Error : public Singleton<Error> {
+class Error : public vtb::Singleton<Error> {
 public:
-  friend class Singleton<Error>;
+  friend class vtb::Singleton<Error>;
 
   static void register_error_callback(uint8_t id, Callback callback);
   static void handle_error(uint8_t id, RcvData data);

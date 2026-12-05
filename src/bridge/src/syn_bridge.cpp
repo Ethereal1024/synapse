@@ -2,7 +2,7 @@
 #include "synapse/syn_task.hpp"
 
 extern "C" {
-void snp_launch_tasks() {
+void syn_launch_tasks() {
   syn::TaskLauncher::instance().launch_tasks();
 }
 }

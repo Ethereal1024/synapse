@@ -4,8 +4,8 @@
 
 #ifdef HAL_UART_MODULE_ENABLED
 
-#include "callback.hpp"
-#include "uart_port.hpp"
+#include "synapse/callback.hpp"
+#include "synapse/uart_port.hpp"
 
 namespace syn::uart
 {

@@ -17,9 +17,9 @@ class TaskBase {
   virtual ~TaskBase() = default;
 };
 
-class TaskLauncher : public Singleton<TaskLauncher> {
+class TaskLauncher : public vtb::Singleton<TaskLauncher> {
  public:
-  friend class Singleton<TaskLauncher>;
+  friend class vtb::Singleton<TaskLauncher>;
 
   void register_task(TaskBase* task);
   void register_loon(Loon* loon);
@@ -94,4 +94,3 @@ class Task : public TaskBase {
 };
 
 }  // namespace syn
-#endif

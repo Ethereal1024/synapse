@@ -21,6 +21,8 @@ target_include_directories(${PROJECT_NAME} PUBLIC
 
 target_link_libraries(${PROJECT_NAME} PUBLIC
   stm32cubemx
+  syn::error
+  syn::defs
 )
 
 add_library(syn::${PROJECT_NAME} ALIAS ${PROJECT_NAME})
